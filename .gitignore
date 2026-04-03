@@ -1,0 +1,11 @@
+# Ignore PDFs
+*.pdf
+
+# Ignore raw datasets
+spam.csv
+spam_features.csv
+AdventuresHolmes.txt
+
+# Ignore system files
+__pycache__/
+.ipynb_checkpoints/
